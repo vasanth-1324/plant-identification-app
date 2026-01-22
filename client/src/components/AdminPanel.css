@@ -1,0 +1,17 @@
+/* Additional styles for admin panel if needed */
+.plant-form-section {
+  margin-bottom: 30px;
+}
+
+.translation-section {
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.translation-section h4 {
+  color: #333;
+  margin-bottom: 15px;
+  font-size: 18px;
+}

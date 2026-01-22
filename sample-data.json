@@ -1,0 +1,48 @@
+{
+  "plants": [
+    {
+      "name": "Tulsi (Holy Basil)",
+      "scientificName": "Ocimum tenuiflorum",
+      "description": "Tulsi is a sacred plant in Hinduism, known for its medicinal properties. It's an aromatic perennial plant with green or purple leaves.",
+      "medicinalUses": "Used to treat respiratory disorders, fever, cough, cold, sore throat, and stress. Also helps in boosting immunity and reducing inflammation.",
+      "growingConditions": "Requires well-drained soil, full sunlight, and regular watering. Grows best in warm, tropical climates.",
+      "region": "Throughout India, especially in North and Central regions",
+      "translations": {
+        "tamil": {
+          "name": "துளசி",
+          "scientificName": "Ocimum tenuiflorum",
+          "description": "துளசி இந்து மதத்தில் புனிதமான தாவரமாகும், அதன் மருத்துவ பண்புகளுக்கு பெயர் பெற்றது. இது பச்சை அல்லது ஊதா இலைகளுடன் கூடிய நறுமண பல்லாண்டு தாவரமாகும்.",
+          "medicinalUses": "சுவாச கோளாறுகள், காய்ச்சல், இருமல், சளி, தொண்டை வலி மற்றும் மன அழுத்தத்தை சிகிச்சை செய்ய பயன்படுகிறது. நோய் எதிர்ப்பு சக்தியை அதிகரிக்கவும், வீக்கத்தை குறைக்கவும் உதவுகிறது.",
+          "growingConditions": "நன்கு வடிகால் மண், முழு சூரிய ஒளி மற்றும் வழக்கமான நீர்ப்பாசனம் தேவை. வெப்பமான, வெப்பமண்டல காலநிலையில் சிறப்பாக வளரும்.",
+          "region": "இந்தியா முழுவதும், குறிப்பாக வடக்கு மற்றும் மத்திய பகுதிகளில்"
+        },
+        "hindi": {
+          "name": "तुलसी",
+          "scientificName": "Ocimum tenuiflorum",
+          "description": "तुलसी हिंदू धर्म में एक पवित्र पौधा है, जो अपने औषधीय गुणों के लिए जाना जाता है। यह हरे या बैंगनी पत्तों वाला एक सुगंधित बारहमासी पौधा है।",
+          "medicinalUses": "श्वसन विकार, बुखार, खांसी, सर्दी, गले में खराश और तनाव के इलाज के लिए उपयोग किया जाता है। प्रतिरक्षा को बढ़ाने और सूजन को कम करने में भी मदद करता है।",
+          "growingConditions": "अच्छी जल निकासी वाली मिट्टी, पूर्ण सूर्य प्रकाश और नियमित पानी की आवश्यकता होती है। गर्म, उष्णकटिबंधीय जलवायु में सबसे अच्छा बढ़ता है।",
+          "region": "पूरे भारत में, विशेष रूप से उत्तरी और मध्य क्षेत्रों में"
+        }
+      }
+    },
+    {
+      "name": "Neem",
+      "scientificName": "Azadirachta indica",
+      "description": "Neem is a fast-growing evergreen tree known for its bitter leaves and medicinal properties. It's often called the 'village pharmacy'.",
+      "medicinalUses": "Used for treating skin conditions, dental care, diabetes, and as an insect repellent. Leaves are used for treating infections and inflammation.",
+      "growingConditions": "Drought-resistant, grows in various soil types. Prefers hot, dry climates and can tolerate poor soil conditions.",
+      "region": "Throughout India, especially in dry regions",
+      "translations": {
+        "hindi": {
+          "name": "नीम",
+          "scientificName": "Azadirachta indica",
+          "description": "नीम एक तेजी से बढ़ने वाला सदाबहार पेड़ है जो अपने कड़वे पत्तों और औषधीय गुणों के लिए जाना जाता है। इसे अक्सर 'गाँव की फार्मेसी' कहा जाता है।",
+          "medicinalUses": "त्वचा की स्थिति, दंत देखभाल, मधुमेह के इलाज के लिए और कीट विकर्षक के रूप में उपयोग किया जाता है। पत्तियों का उपयोग संक्रमण और सूजन के इलाज के लिए किया जाता है।",
+          "growingConditions": "सूखा प्रतिरोधी, विभिन्न प्रकार की मिट्टी में बढ़ता है। गर्म, शुष्क जलवायु पसंद करता है और खराब मिट्टी की स्थिति को सहन कर सकता है।",
+          "region": "पूरे भारत में, विशेष रूप से शुष्क क्षेत्रों में"
+        }
+      }
+    }
+  ]
+}
